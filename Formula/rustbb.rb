@@ -4,28 +4,28 @@
 class Rustbb < Formula
   desc "Lightweight bulletin board in one executable"
   homepage "https://rustbb.github.io"
-  version "0.8.0" # the archives' names end in the architecture, which Homebrew takes for one
+  version "0.9.2" # the archives' names end in the architecture, which Homebrew takes for one
   license :cannot_represent # the RustBB License: free to use, binaries only
 
   on_macos do
     on_arm do
-      url "https://github.com/rustbb/releases/releases/download/v0.8.0/rustbb-0.8.0-macos-arm64.tar.gz"
-      sha256 "f28c5ff3a3af52da2efc679b3ad3226770c368d8c86331221bb335d399d7468c"
+      url "https://github.com/rustbb/releases/releases/download/v0.9.2/rustbb-0.9.2-macos-arm64.tar.gz"
+      sha256 "ee459b035f76a3721953e7faad89dd4059151e86ebd391ea0bb90ce16b692950"
     end
     on_intel do
-      url "https://github.com/rustbb/releases/releases/download/v0.8.0/rustbb-0.8.0-macos-x86_64.tar.gz"
-      sha256 "806707fc3661f7db19db60e987f36d17edd9539ad70aca62b1a3c5ec960a7ddc"
+      url "https://github.com/rustbb/releases/releases/download/v0.9.2/rustbb-0.9.2-macos-x86_64.tar.gz"
+      sha256 "70fc75134052f001c25628809f5abe200505ad792f971538678f3b8715e129f4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/rustbb/releases/releases/download/v0.8.0/rustbb-0.8.0-linux-x86_64.tar.gz"
-      sha256 "daeaa1ad955b6aea5b84181fe1bfee08e5802c6747bc0190d469fe5b5c174808"
+      url "https://github.com/rustbb/releases/releases/download/v0.9.2/rustbb-0.9.2-linux-x86_64.tar.gz"
+      sha256 "6a50bc0da47aee7c102b4cb051848d3b0c496c7b328a7df6231a956d5a1f3523"
     end
     on_arm do
-      url "https://github.com/rustbb/releases/releases/download/v0.8.0/rustbb-0.8.0-linux-arm64.tar.gz"
-      sha256 "2b736e93cd1d8e78df15327a18bdecb24afee50b1bf7ca131059318f7ad884e5"
+      url "https://github.com/rustbb/releases/releases/download/v0.9.2/rustbb-0.9.2-linux-arm64.tar.gz"
+      sha256 "14fe9b347e8cd239639daf00835ef6d9f6c1966a7c5be85a33faf6f7fc474281"
     end
   end
 
